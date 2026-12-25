@@ -1,0 +1,23 @@
+{
+  "scenario": "loan_shield",
+  "user_language": "ta-IN",
+  "extracted_summary": {
+    "institution_name": "ABC Finance Ltd",
+    "document_date": "2026-11-15",
+    "total_paid_or_debited": 15885,
+    "agreed_amount": 15000
+  },
+  "findings": [
+    {
+      "item_name": "Unmapped Processing / Insurance Fee",
+      "amount_inr": 885,
+      "prism_status": "MISMATCH",
+      "confidence": 0.94,
+      "clause_reference": "Clause 4.2: No hidden recurring charges permitted"
+    }
+  ],
+  "total_recoverable_inr": 885,
+  "tamil_explanation": "Unmapped charge of Rs.885 detected outside loan agreement clauses.",
+  "complaint_draft": "To The Grievance Redressal Officer...",
+  "escalation_portal": "RBI CMS Portal (cms.rbi.org.in)"
+}
