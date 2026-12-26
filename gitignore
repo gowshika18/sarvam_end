@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.db
